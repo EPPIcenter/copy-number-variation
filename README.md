@@ -72,7 +72,7 @@ panel_information/
 ```
 
 - **`{pool}_amplicon_info.tsv`** — Defines amplicon coordinates and target names for each pool.
-- **`{pool}_target_of_interest.tsv`** — Lists CNV targets of interest and their gene groups (e.g. `HRP2`, `HRP3`, `PM2`).
+- **`{pool}_target_of_interest.tsv`** — Lists CNV targets of interest and their target groups (e.g. `HRP2_P34`, `HRP2_P4`, `HRP2_DD2`, `HRP3_P34`, `MDR1`, `PM`, `CRT`). Pools with no CNV targets of interest (`D1.1`, `M1.addon`, `M2.1`) have header-only files.
 - **`validated_target_filter.tsv`** — Subset of targets used for filtering and normalisation. Only targets present in both this file and your pools' amplicon info are analysed.
 
 All sequencing runs in a single analysis must use the same set of pools.
