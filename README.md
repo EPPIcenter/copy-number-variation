@@ -1,6 +1,6 @@
 # Copy number variation estimation
 
-This repository estimates copy number variation (CNV) from [mad4hatter](https://github.com/eppicenter/mad4hatter) sequencing output. Use **`estCNV.qmd`** to run the analysis on your data.
+This repository estimates copy number variation (CNV) from [the mad4hatter pipeline](https://github.com/eppicenter/mad4hatter) sequencing output. It is set up for MADHatTeR and PfPHAST pools. Use **`estCNV.qmd`** to run the analysis on your data.
 
 ## Prerequisites
 
